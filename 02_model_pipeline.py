@@ -25,11 +25,11 @@ TASARIM KARARLARI
 4. COKLU MODEL KIYASI + en iyi modelin secilmesi.
 
 Cikti:
-  - /mnt/user-data/outputs/model_predictions.csv
-  - /mnt/user-data/outputs/feature_importance_v2.csv
-  - /mnt/user-data/outputs/model_comparison.csv
-  - /mnt/user-data/outputs/model_artifacts.joblib
-  - /mnt/user-data/outputs/model_report.json
+  - output/model_predictions.csv
+  - output/feature_importance_v2.csv
+  - output/model_comparison.csv
+  - output/model_artifacts.joblib
+  - output/model_report.json
 """
 
 from __future__ import annotations
@@ -69,7 +69,7 @@ warnings.filterwarnings("ignore")
 # Cikti dizini: SALES_OUTPUT_DIR ortam degiskeni ile degistirilebilir.
 #   Linux/macOS : export SALES_OUTPUT_DIR="./cikti"
 #   Windows     : set SALES_OUTPUT_DIR=.\cikti
-OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", "/mnt/user-data/outputs")
+OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
 INPUT_CSV = os.path.join(OUTPUT_DIR, "sales_data_v2.csv")
 
 COMMISSION_RATE = 0.15          # %15 platform komisyonu

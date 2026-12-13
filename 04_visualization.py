@@ -31,7 +31,7 @@ from matplotlib.patches import Patch
 # Cikti dizini: SALES_OUTPUT_DIR ortam degiskeni ile degistirilebilir.
 #   Linux/macOS : export SALES_OUTPUT_DIR="./cikti"
 #   Windows     : set SALES_OUTPUT_DIR=.\cikti
-OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", "/mnt/user-data/outputs")
+OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
 
 # --- Gorsel kimlik ---
 plt.rcParams.update({

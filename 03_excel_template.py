@@ -13,7 +13,7 @@ Sayfalar:
   3. Ayarlar       -> komisyon orani, marj, hedef aralik sayisi
   4. Ozet          -> girilen veriden otomatik hesaplanan kontrol paneli
 
-Cikti: /mnt/user-data/outputs/satis_veri_sablonu.xlsx
+Cikti: output/satis_veri_sablonu.xlsx
 """
 
 from __future__ import annotations
@@ -31,7 +31,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 # Cikti dizini: SALES_OUTPUT_DIR ortam degiskeni ile degistirilebilir.
 #   Linux/macOS : export SALES_OUTPUT_DIR="./cikti"
 #   Windows     : set SALES_OUTPUT_DIR=.\cikti
-OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", "/mnt/user-data/outputs")
+OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
 OUTPUT_XLSX = os.path.join(OUTPUT_DIR, "satis_veri_sablonu.xlsx")
 
 N_ROWS = 400          # doldurulabilir satir sayisi

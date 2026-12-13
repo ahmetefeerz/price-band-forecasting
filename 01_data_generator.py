@@ -27,7 +27,7 @@ Bu sayede model, fiyati ONCEDEN BILINEN degiskenlerden tahmin edebilir
 (maliyet, rakip fiyati, kampanya takvimi, stok) -- yani veri sizintisi
 olmadan gercek bir tahmin problemi olusur.
 
-Cikti: /mnt/user-data/outputs/sales_data_v2.csv
+Cikti: output/sales_data_v2.csv
 """
 
 from __future__ import annotations
@@ -42,7 +42,7 @@ import pandas as pd
 # Cikti dizini: SALES_OUTPUT_DIR ortam degiskeni ile degistirilebilir.
 #   Linux/macOS : export SALES_OUTPUT_DIR="./cikti"
 #   Windows     : set SALES_OUTPUT_DIR=.\cikti
-OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", "/mnt/user-data/outputs")
+OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
 OUTPUT_CSV = os.path.join(OUTPUT_DIR, "sales_data_v2.csv")
 
 

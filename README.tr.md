@@ -108,7 +108,7 @@ pip install -r requirements.txt
 
 ### Çıktı dizini
 
-Tüm scriptler çıktıyı `SALES_OUTPUT_DIR` ortam değişkeninin gösterdiği yere yazar. Ayarlanmamışsa `/mnt/user-data/outputs` kullanılır — **kendi bilgisayarınızda bunu mutlaka değiştirin:**
+Tüm scriptler çıktıyı `SALES_OUTPUT_DIR` ortam değişkeninin gösterdiği yere yazar. Ayarlanmamışsa scriptlerin yanındaki `output/` klasörü kullanılır. Başka bir yere yazmak için:
 
 ```bash
 # Linux / macOS

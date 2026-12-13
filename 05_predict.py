@@ -30,7 +30,7 @@ import pandas as pd
 # Cikti dizini: SALES_OUTPUT_DIR ortam degiskeni ile degistirilebilir.
 #   Linux/macOS : export SALES_OUTPUT_DIR="./cikti"
 #   Windows     : set SALES_OUTPUT_DIR=.\cikti
-OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", "/mnt/user-data/outputs")
+OUTPUT_DIR = os.environ.get("SALES_OUTPUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
 ARTIFACT_PATH = os.path.join(OUTPUT_DIR, "model_artifacts.joblib")
 DEFAULT_HISTORY = os.path.join(OUTPUT_DIR, "sales_data_v2.csv")
 

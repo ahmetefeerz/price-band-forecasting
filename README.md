@@ -56,7 +56,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-Set an output directory first. If you don't, the scripts write to `/mnt/user-data/outputs`.
+Outputs go to `./output` next to the scripts by default. Set `SALES_OUTPUT_DIR` (or pass `--cikti DIR` to `run_all.py`) to write elsewhere.
 
 ```bash
 # Linux/macOS
@@ -115,4 +115,4 @@ Code identifiers, CLI flags and console output are in Turkish.
 
 ## License
 
-No license file has been added yet. All rights are reserved until one is.
+[MIT](LICENSE)

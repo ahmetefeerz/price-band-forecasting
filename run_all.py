@@ -98,7 +98,7 @@ def main() -> None:
     env = os.environ.copy()
     if args.cikti:
         env["SALES_OUTPUT_DIR"] = os.path.abspath(args.cikti)
-    cikti_dizin = env.get("SALES_OUTPUT_DIR", "/mnt/user-data/outputs")
+    cikti_dizin = env.get("SALES_OUTPUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
     os.makedirs(cikti_dizin, exist_ok=True)
 
     print("=" * 72)
